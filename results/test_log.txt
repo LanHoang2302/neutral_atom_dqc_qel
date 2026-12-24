@@ -1,0 +1,9 @@
+test_agpsr_exact_on_pseudo_frequencies (test_pipeline.TestPipeline.test_agpsr_exact_on_pseudo_frequencies) ... ok
+test_analytic_ground_truth (test_pipeline.TestPipeline.test_analytic_ground_truth) ... ok
+test_physical_model (test_pipeline.TestPipeline.test_physical_model) ... ok
+test_pipeline (test_pipeline.TestPipeline.test_pipeline) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.610s
+
+OK

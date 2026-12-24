@@ -1,0 +1,117 @@
+{
+  "simulation_only": true,
+  "model": {
+    "omega": 9.0,
+    "distance": 8.7,
+    "c6": 867079.5723907829,
+    "delay_us": 0.16,
+    "delay_detuning": -10.5
+  },
+  "interaction_rad_per_us": 1.9996014317704638,
+  "generator_spectral_gaps": [
+    0.2194699139,
+    1.9029972018,
+    1.9084132477,
+    2.1224671157,
+    2.1278831616,
+    4.0308803634
+  ],
+  "shifts": [
+    0.9,
+    2.47
+  ],
+  "pseudo_gaps": [
+    2.0,
+    4.0
+  ],
+  "agpsr_weights": [
+    0.8102771699618625,
+    -0.21649734305762444
+  ],
+  "modes": {
+    "paper_like": {
+      "parameters": {
+        "theta": 5.58,
+        "duration_us": 0.2,
+        "scale": 1.0,
+        "bias": 0.0
+      },
+      "differential_mse_training": 0.16336671183227452,
+      "differential_rmse_training": 0.4041864815060921,
+      "boundary_abs_error": 0.7128514085255279,
+      "solution_rmse_on_601_points": 0.42192504342049847,
+      "agpsr_derivative_rmse_vs_exact_emulator": 0.01374980599396267,
+      "agpsr_derivative_domain": [
+        2.47,
+        8.0
+      ],
+      "analytic_minimum_x": 5.139679571820478,
+      "analytic_minimum_f": -0.8907782555333164,
+      "qel": {
+        "x_opt": 3.28113392344381,
+        "f_opt": -0.8793097752456255,
+        "x_best_sample": 3.328,
+        "candidates": [
+          2.0,
+          3.28113392344381,
+          6.942920938953278,
+          8.0
+        ],
+        "candidate_values": [
+          -0.12724668181446858,
+          -0.8793097752456255,
+          0.8616689809552088,
+          0.054205824952682335
+        ]
+      },
+      "qel_x_abs_error": 1.8585456483766682
+    },
+    "extended": {
+      "parameters": {
+        "theta": 2.4985153033494356,
+        "duration_us": 0.17977527929609402,
+        "scale": -1.1181403675921369,
+        "bias": -0.17246176425804038
+      },
+      "differential_mse_training": 0.0038344145661308743,
+      "differential_rmse_training": 0.06192264986360705,
+      "boundary_abs_error": 0.0,
+      "solution_rmse_on_601_points": 0.03492132071609155,
+      "agpsr_derivative_rmse_vs_exact_emulator": 0.01058881421714593,
+      "agpsr_derivative_domain": [
+        2.47,
+        8.0
+      ],
+      "analytic_minimum_x": 5.139679571820478,
+      "analytic_minimum_f": -0.8907782555333164,
+      "qel": {
+        "x_opt": 5.2004754958688535,
+        "f_opt": -0.8704151970937388,
+        "x_best_sample": 5.233,
+        "candidates": [
+          2.0,
+          3.2327666508238786,
+          3.547488383707681,
+          5.2004754958688535,
+          7.269301223918606,
+          8.0
+        ],
+        "candidate_values": [
+          -0.06354284688757508,
+          -0.570816661642715,
+          -0.5476294966812482,
+          -0.8704151970937388,
+          0.4030844955851476,
+          0.048666900555445675
+        ]
+      },
+      "qel_x_abs_error": 0.060795924048375305,
+      "optimizer": {
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 36,
+        "objective_evaluations": 749
+      }
+    }
+  }
+}
